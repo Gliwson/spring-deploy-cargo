@@ -55,6 +55,12 @@
 	<build>
 		<plugins>
 			<plugin>
+				<!-- 2.6 from Boot 1.4 fails on Java 17+ (XStream); 3.x works -->
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-war-plugin</artifactId>
+				<version>3.4.0</version>
+			</plugin>
+			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
 			</plugin>
